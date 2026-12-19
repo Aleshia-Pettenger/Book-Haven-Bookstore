@@ -24,19 +24,19 @@ Mobile Wireframes: <br/>
 <br />
 <br />
 Desktop Wireframes: <br/>
-<img src="https://imgur.com/77Sfxz" height="80%" width="80%" alt="Desktop Wireframe"/>
+<img src="https://i.imgur.com/DgXTg0V.png" height="80%" width="80%" alt="Desktop Wireframe"/>
 <br />
 <br />
-Enter the number of passes: <br/>
-<img src="https://i.imgur.com/nCIbXbg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Desktop Home Page: <br/>
+<img src="https://i.imgur.com/mWU1dv2.png" height="80%" width="80%" alt="Desktop Home Page"/>
 <br />
 <br />
-Confirm your selection:  <br/>
-<img src="https://i.imgur.com/cdFHBiU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Mobile Home Page: <br/>
+<img src="https://i.imgur.com/3dbXZAx.png" height="50%" width="50%" alt="Mobile Home Page"/>
 <br />
 <br />
-Wait for process to complete (may take some time):  <br/>
-<img src="https://i.imgur.com/JL945Ga.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Desktop Gallary Page: <br/>
+<img src="https://i.imgur.com/6uZmHmI.png" height="80%" width="80%" alt="Desktop Gallery page"/>
 <br />
 <br />
 Sanitization complete:  <br/>
