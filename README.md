@@ -14,16 +14,17 @@ A fictional bookstore website created as a college project. The development proc
 <h2>Environment Used </h2>
 
 - <b>StackBlitz</b>
+- <b>Figma</b>
 
 <h2>Walk-through:</h2>
 
 <p align="center">
-Launch the utility: <br/>
-<img src="https://i.imgur.com/62TgaWL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Mobile Wireframes: <br/>
+<img src="https://i.imgur.com/oIb56Pc.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Select the disk:  <br/>
-<img src="https://i.imgur.com/tcTyMUE.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Desktop Wireframes: <br/>
+<img src="https://imgur.com/77Sfxz" height="80%" width="80%" alt="Desktop Wireframe"/>
 <br />
 <br />
 Enter the number of passes: <br/>
