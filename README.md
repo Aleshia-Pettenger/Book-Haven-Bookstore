@@ -35,14 +35,26 @@ Mobile Home Page: <br/>
 <img src="https://i.imgur.com/3dbXZAx.png" height="50%" width="50%" alt="Mobile Home Page"/>
 <br />
 <br />
-Desktop Gallary Page: <br/>
+Desktop Gallery Page: <br/>
 <img src="https://i.imgur.com/6uZmHmI.png" height="80%" width="80%" alt="Desktop Gallery page"/>
 <br />
 <br />
-Sanitization complete:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Mobile Gallery Page:  <br/>
+<img src="https://i.imgur.com/SKyJgDh.png" height="50%" width="50%" alt="Mobile Gallery page"/>
 <br />
 <br />
-Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Desktop About Us Page:  <br/>
+<img src="https://i.imgur.com/8Y0qBHE.png" height="80%" width="80%" alt="Desktop About US Page"/>
+<br />
+<br />
+Mobile About Us Page:  <br/>
+<img src="https://i.imgur.com/tq1BlPu.png" height="50%" width="50%" alt="Mobile Gallery page"/>
+<br />
+<br />
+Desktop Events Page:  <br/>
+<img src="https://i.imgur.com/x3s7XJL.png" height="80%" width="80%" alt="Desktop Events Page"/>
+<br />
+<br />
+Mobile Events Page:  <br/>
+<img src="https://i.imgur.com/9HVKfDz.png" height="50%" width="50%" alt="Mobile Events page"/>
 </p>
