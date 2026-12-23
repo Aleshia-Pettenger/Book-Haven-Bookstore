@@ -91,11 +91,15 @@ Shopping cart after clearing cart:  <br/>
 
 <p align="center">
 Cart Cleared: <br/>
-<img src="https://i.imgur.com/BiNq39X.png" height="80%" width="80%" alt="Cart Cleared Message"/>
+<img src="https://i.imgur.com/BiNq39X.png" height="50%" width="50%" alt="Cart Cleared Message"/>
 <br />
 <br />
 Process Order: <br/>
-<img src="https://i.imgur.com/pegCjNY.png" height="80%" width="80%" alt="Processed order message"/>
+<img src="https://i.imgur.com/pegCjNY.png" height="50%" width="50%" alt="Processed Order Message"/>
+<br />
+<br />
+Comple Contact US Form: <br/>
+<img src="https://i.imgur.com/zaebuye.png" height="80%" width="80%" alt="Complete Contact Us Form Message"/>
 <br />
 <br />
 </p>
@@ -103,10 +107,25 @@ Process Order: <br/>
 <h2>Input Validation: </h2>
 
 <p align="center">
-Shopping cart empty:  <br/>
-<img src="https://i.imgur.com/6glCjo4.png" height="80%" width="80%" alt="Shopping Cart Empty"/>
+Email Required:  <br/>
+<img src="https://i.imgur.com/T4ZZAWO.png" height="50%" width="50%" alt="Email Required"/>
+<br />
+<br />
+Name Required:  <br/>
+<img src="https://i.imgur.com/KtnoLZm.png" height="50%" width="50%" alt="Name Required"/>
+<br />
 <br />
 </p>
 
 <h2>Session Storage: </h2>
+
+<p align="center">
+Before processing order:  <br/>
+<img src="https://i.imgur.com/xSuXkPS.png" height="50%" width="50%" alt="Session storage before processing order"/>
 <br />
+<br />
+After Processing order:  <br/>
+<img src="https://i.imgur.com/x0lQHDh.png" height="50%" width="50%" alt="Session Storage after Processing order"/>
+<br />
+<br />
+</p>
