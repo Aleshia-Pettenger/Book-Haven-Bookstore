@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Book Haven - Home</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://kit.fontawesome.com/e9ff828876.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="top-header">
+        <img src="image/logo.png" alt="Book Haven Logo">
+        <h1>About Us <br> <span>Book Haven Book Store</span></h1>
+      <div class="header-right">
+        <nav>
+          <div id="full-menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+          </div>
+
+        <div id="burger-menu">
+          <svg xmlns="http://www.w3.org/2000/svg" height="2.0em" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg>
+          <ul id="burger-menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+          </ul>
+        </div>
+        </nav>
+       </div>
+     </div>
+    </header>
+
+  <main class="about-page">
+  <section>
+
+    <div class="our-story">
+      <h2>Our Story</h2>
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipiscing elit.
+        Quisque faucibus ex sapien vitae pellentesque sem placerat.
+        In id cursus mi pretium tellus duis convallis.
+        Tempus leo eu aenean sed diam urna tempor.
+        Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+        Iaculis massa nisl malesuada lacinia integer nunc posuere.
+        Ut hendrerit semper vel class aptent taciti sociosqu.
+        Ad litora torquent per conubia nostra inceptos himenaeos.
+      </p>
+    </div>
+
+    <form action="" method="post" id="newsletterform">
+
+    <fieldset>
+      <legend>Subscribe to our Newsletter</legend>
+  
+      <label>
+        Email
+        <input type="email" name="email" required>
+      </label>
+  
+      <button type="submit" class="subscribe-button">Subscribe</button>
+  
+    </fieldset>
+  
+  </form>
+  
+  
+  <form action="" method="post" id="contactusform">
+  
+    <fieldset>
+      <legend>Contact Us</legend>
+
+      <label>
+      Name
+      <input type="text" name="name" id="name" required>
+      </label>
+
+      <label>
+      Email
+      <input type="email" name="email" id="email" required>
+      </label>
+
+      <label class="reason">
+        Reason for communication:
+        <select name="commenttype" id="commenttype">
+          <optgroup label="Feedback">
+            <option value="comment">Comment</option>
+            <option value="compliment">Compliment</option>
+           <option value="complaint">Complaint</option>
+         </optgroup>
+  
+          <optgroup label="Request">
+            <option value="book">Book</option>
+           <option value="event-info">Event Info</option>
+         </optgroup>
+       </select>
+       </label>
+  
+      <label class="comments" id="comment">
+        Comments:
+      <textarea name="comment" rows="7"></textarea>
+      </label>
+  
+      <div class="form-buttons">
+        <input class="submit-button" type="submit" value="Submit">
+        <input class="clear-button" type="reset" value="Clear">
+      </div>
+    </fieldset>
+  </form>
+
+    <table id="hours">
+      <thead>
+        <tr>
+          <th colspan="3">Hours of Operation</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <th>Days</th>
+          <th>Open</th>
+          <th>Closed</th>
+        </tr>
+
+        <tr>
+          <td>Mon-Fri</td>
+          <td>9am</td>
+          <td>8pm</td>
+        </tr>
+
+        <tr>
+          <td>Saturday</td>
+          <td>10am</td>
+          <td>6pm</td>
+        </tr>
+
+        <tr>
+          <td>Sunday</td>
+          <td>11am</td>
+          <td>5pm</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+</main>
+
+<footer>
+<div class="social-media">
+ <h5>Social Media</h5>
+  <a href="https://www.facebook.com">
+   <i class="fa-brands fa-facebook" alt="Facebook"></i>
+  </a>
+  <a href="https://www.instagram.com">
+    <i class="fa-brands fa-instagram" alt="Instagram"></i>
+  </a>
+  <a href="https://www.twitter.com">
+    <i class="fa-brands fa-x-twitter" alt="Twitter"></i>
+  </a>
+  <a href="https://www.tiktok.com">
+  <i class="fa-brands fa-tiktok" alt="TikTok"></i>
+ </a>
+</div>
+<p>© 2026 Book Haven Bookstore all rights reserved</p>
+</footer>
+</body>
+</html>
